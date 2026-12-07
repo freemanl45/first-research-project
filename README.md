@@ -1,7 +1,7 @@
 # LIBERO and SmolVLA Project
 **Objective**
 
-Train and evaluate SmolVLA using the LIBERO benchmark through LeRobot
+Train and evaluate SmolVLA using the LIBERO benchmark through LeRobot. MS Copilot was used to assist in the making of this project
 
 **Environment**
 
