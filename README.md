@@ -5,15 +5,24 @@ Train and evaluate SmolVLA using the LIBERO benchmark through LeRobot. MS Copilo
 
 **Environment**
 
-Google Colab Pro
+- Google Colab Pro
 
-NVIDA L4 GPU
+- NVIDA L4 GPU
 
-LeRobot v. 0.7.0
+- LeRobot v. 0.7.0
 
-LIBERO
+- LIBERO
 
-SmolVLA
+- SmolVLA
+
+**Setup**
+
+from google.colab import drive
+drive.mount('/content/drive')
+
+pip install lerobot==0.7.0
+pip install "lerobot[libero]"
+pip install num2words
 
 **Training**
 
@@ -28,3 +37,22 @@ lerobot-train \
   --output_dir=/content/drive/MyDrive/robotics_project/checkpoints/libero_smolvla \
   --steps=100 \
   --batch_size=8
+  
+**Evaluation**
+
+lerobot-eval \
+  --policy.path="/content/drive/MyDrive/robotics_project/checkpoints/libero_smolvla/checkpoints/000100/pretrained_model" \
+  --env.type=libero \
+  --eval.n_episodes=1 \
+  --eval.max_episode_steps=50
+
+**Results**
+- Training completed successfully.
+- Model checkpoint was saved to Google Drive.
+- Evaluation success rate: 0% (0/10 episodes).
+  
+**Artifacts**
+
+Checkpoint location: checkpoints/libero_smolvla/checkpoints/000100/pretrained_model
+
+  
