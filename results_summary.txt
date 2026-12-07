@@ -1,0 +1,14 @@
+Dataset: lerobot/libero
+
+Training:
+- Steps = 100
+- Checkpoint successfully generated
+
+Evaluation:
+- Episodes = 10
+- Successes = 0
+- Success Rate = 0.0%
+
+Checkpoint:
+- model.safetensors size = 865 MB
+- Stored in Google Drive
