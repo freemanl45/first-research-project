@@ -58,4 +58,14 @@ Checkpoint location: checkpoints/libero_smolvla/checkpoints/000100/pretrained_mo
 **Trained Checkpoint**
 
 https://drive.google.com/drive/folders/1m1pt3ahTveAt-rOBDydSI2-xKoHqle7a?usp=drive_link
+
+**Results**
+See: summary_results.png
+
+Summary:
+
+- Training completed successfully.
+- Checkpoint generated and saved.
+- Evaluation completed.
+- Success rate: 0% (0/10 episodes).
   
