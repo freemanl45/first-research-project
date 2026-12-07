@@ -55,4 +55,6 @@ lerobot-eval \
 
 Checkpoint location: checkpoints/libero_smolvla/checkpoints/000100/pretrained_model
 
+**Trained Checkpoint**
+https://drive.google.com/drive/folders/1m1pt3ahTveAt-rOBDydSI2-xKoHqle7a?usp=drive_link
   
