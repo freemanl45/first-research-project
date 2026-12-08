@@ -2,6 +2,7 @@
 **Objective**
 
 Train and evaluate SmolVLA using the LIBERO benchmark through LeRobot. MS Copilot was used to assist in the making of this project.
+https://copilot.cloud.microsoft/chat/share/eyJzaGFyZUlkIjoiYmM4ZmI5NzgtMmQ4Zi00OGFhLTgwZmMtZGI4ZmU5ZThkNDU1IiwiY29udmVyc2F0aW9uSWQiOiIxYzk3MzcwOS03NTY3LTQ1MzItYjg0OS1jNDViZmFlMGJjNDkifQ%3D%3D
 
 **Environment**
 
